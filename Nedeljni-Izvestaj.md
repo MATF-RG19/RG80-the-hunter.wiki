@@ -4,5 +4,14 @@ Uradjeno ove nedelje:
 * Makefile
 
 Za sledecu nedelju:
-* Na klik misa postavljanje tacke na poziciji misa
+* Skica patkice
 * Izlaz na Esc
+### Nedelja 2:
+Uradjeno ove nedelje:
+* Izlaz na Escape
+* Skica patkice
+
+Za sledecu nedelju:
+* 3D skica pticice
+
+### Nedelja 3:
