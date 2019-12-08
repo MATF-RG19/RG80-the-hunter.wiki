@@ -12,6 +12,15 @@ Uradjeno ove nedelje:
 * Skica patkice
 
 Za sledecu nedelju:
-* 3D skica pticice
+* 3D skica ptkice
 
 ### Nedelja 3:
+Uradjeno ove nedelje:
+* Osvetljenje
+* Materijali
+* Funkcija za crtanje patkica
+
+Za sledecu nedelju:
+* scena
+
+### Nedelja 4:
