@@ -24,3 +24,10 @@ Za sledecu nedelju:
 * scena
 
 ### Nedelja 4:
+Uradjeno ove nedelje:
+* Postavili pod
+* napravili prticu koja lici na ovcu (razmisljamo da li je bolje da se love letece ovce...)
+
+Za sledecu nedelju:
+* drvece i zbunje
+* odluka ptica ili ovca
