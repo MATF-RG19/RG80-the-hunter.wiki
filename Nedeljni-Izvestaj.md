@@ -31,3 +31,31 @@ Uradjeno ove nedelje:
 Za sledecu nedelju:
 * drvece i zbunje
 * odluka ptica ili ovca
+
+### Nedelja 5:
+Uradjeno ove nedelje:
+* odluceno je da cemo koristi ovcu
+* oblik plena je namesten da odgovara izabranoj meti
+
+Za sledecu nedelju:
+* drvo
+* zbun
+
+### Nedelja 6:
+Uradjeno ove nedelje:
+* drvece i zbunje zavrseno
+* poceli smo rad sa generatorima
+
+Za sledecu nedelju:
+* generator
+* pocetak rada na sistemu za ciljanje
+
+### Nedelja 7:
+Uradjeno ove nedelje:
+* zavrseni generator drveca, meta i zbunja
+
+Za sledecu nedelju:
+* sistem za pucanje
+
+### Nedelja 8:
+Zavrsen sistem za pucanje i kraj projekta
