@@ -1,7 +1,12 @@
 ### Opis:
-Igrica u kojoj igrac puca u patke koje lete na ekranu i za svaku pogodjenu dobija poene. Posle 3 pobegle patke igra se zavrsava.
+Igrica u kojoj igrac ima zadatak da unisti sto vise meta sa oruzijima koji unistavaju citave kvadrante vidljivog polja. Oruzija su povezana zajedno i posle koriscenja jednog oruzija su stavljena na punjenje. Kako su mete vrlo strasljive, sto vise njih bude unisteno to se one brze krecu pokusavajuci da pobegnu.
+Bojno polje je u potpunosti randomizovano.
+
 ### Nacin igre:
-Ciljanje : pomeranjem misa
-Pucanje : levi klik misa
-Izlazenje iz igre : ESC
-Restartovanje igre : R ili r
+Ciljanje: **ASQW**
+Pokretanje igre: **G** ili **g**
+Izlazenje iz igre : **ESC**
+Restartovanje igre : **R** ili **r**
+Pauza: **T** ili **t**
+
+Pozicija dugmeta na tastaturi za ciljanje odgovara kvadrantu vidljivog polja koji on unistava.
