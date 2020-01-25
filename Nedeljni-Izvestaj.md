@@ -62,3 +62,5 @@ Zavrsen sistem za pucanje
 
 ### Nedelja 9:
 Zivoti, teksture i kontola tezine
+
+![Screenshot igrice](https://raw.githubusercontent.com/MATF-RG19/RG80-the-hunter/master/TheHunter/ScreenShots/screanShot2.png)
