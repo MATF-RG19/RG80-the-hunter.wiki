@@ -58,4 +58,7 @@ Za sledecu nedelju:
 * sistem za pucanje
 
 ### Nedelja 8:
-Zavrsen sistem za pucanje i kraj projekta
+Zavrsen sistem za pucanje
+
+### Nedelja 9:
+Zivoti, teksture i kontola tezine
